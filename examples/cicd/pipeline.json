@@ -1,0 +1,20 @@
+{
+  "name": "platform-and-mlops",
+  "stages": [
+    "unit_tests",
+    "integration_tests_mock",
+    "iac_validate",
+    "iac_plan",
+    "policy_check",
+    "ai_eval_regression",
+    "release_canary",
+    "audit_emit"
+  ],
+  "release_strategy": {
+    "type": "canary",
+    "percent": 10,
+    "bake_minutes": 30,
+    "rollback_plan": "auto-rollback to last known good image + disable new model route"
+  }
+}
+

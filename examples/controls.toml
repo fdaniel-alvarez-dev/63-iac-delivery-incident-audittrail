@@ -1,0 +1,23 @@
+[thresholds]
+# Max number of drifted resources before raising severity.
+max_drift_resources = 2
+max_audit_event_age_days = 3650
+
+required_pipeline_stages = [
+  "unit_tests",
+  "integration_tests_mock",
+  "iac_validate",
+  "iac_plan",
+  "policy_check",
+  "ai_eval_regression",
+  "release_canary",
+  "audit_emit",
+]
+
+required_slos = ["availability", "latency_p95_ms", "error_rate"]
+
+required_runbooks = [
+  "docs/runbooks/01-iac-drift.md",
+  "docs/runbooks/02-cicd-release-safety.md",
+  "docs/runbooks/03-ai-inference-incident.md",
+]

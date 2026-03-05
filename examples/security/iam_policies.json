@@ -1,0 +1,27 @@
+{
+  "roles": [
+    {
+      "name": "inference-runtime",
+      "statements": [
+        {
+          "actions": ["s3:GetObject", "s3:PutObject"],
+          "resources": ["arn:aws:s3:::audit-logs/*"]
+        },
+        {
+          "actions": ["logs:CreateLogStream", "logs:PutLogEvents"],
+          "resources": ["arn:aws:logs:us-east-1:123456789012:log-group:/platform/inference/*"]
+        }
+      ]
+    },
+    {
+      "name": "breakglass-operator",
+      "statements": [
+        {
+          "actions": ["eks:DescribeCluster", "eks:ListClusters"],
+          "resources": ["*"]
+        }
+      ]
+    }
+  ]
+}
+

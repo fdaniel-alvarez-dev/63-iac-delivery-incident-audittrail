@@ -1,0 +1,9 @@
+{
+  "resources": [
+    {"id": "k8s/ns/ai-platform", "type": "kubernetes_namespace", "hash": "7f0ac07"},
+    {"id": "k8s/svc/inference-gateway", "type": "kubernetes_service", "hash": "1b1cf9c"},
+    {"id": "iam/role/inference-runtime", "type": "iam_role", "hash": "d00b1e5"},
+    {"id": "s3/bucket/audit-logs", "type": "s3_bucket", "hash": "a11d1e0"}
+  ]
+}
+

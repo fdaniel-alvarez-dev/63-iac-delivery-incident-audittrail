@@ -1,0 +1,17 @@
+service = "ai-inference-gateway"
+
+[[slos]]
+name = "availability"
+target = 0.999
+window_days = 28
+
+[[slos]]
+name = "latency_p95_ms"
+target = 350
+window_days = 28
+
+[[slos]]
+name = "error_rate"
+target = 0.01
+window_days = 28
+

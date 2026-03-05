@@ -1,0 +1,17 @@
+name = "prod"
+terraform_version = "1.6.6"
+required_tags = ["owner", "cost_center", "environment"]
+
+[providers]
+aws = "5.30.0"
+kubernetes = "2.25.2"
+
+[backend]
+type = "s3"
+remote_state = true
+locking = true
+encryption = true
+
+[change_policy]
+requires_approval = true
+break_glass_requires_ticket = true

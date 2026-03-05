@@ -1,0 +1,4 @@
+primary = "platform-oncall"
+secondary = "data-oncall"
+handoff = "Weekly rotation; handoff doc includes current risks, recent changes, and open incidents."
+

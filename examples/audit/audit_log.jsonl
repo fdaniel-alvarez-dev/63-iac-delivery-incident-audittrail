@@ -1,0 +1,7 @@
+{"type":"change_requested","ts_utc":"2026-03-01T12:00:00Z","change_id":"chg-20260301-001","actor":"alice","summary":"Update inference gateway service config","commit_sha":"abc1234"}
+{"type":"change_approved","ts_utc":"2026-03-01T12:15:00Z","change_id":"chg-20260301-001","actor":"bob","reason":"Validated plan, policy, and eval regression"}
+{"type":"cicd_run","ts_utc":"2026-03-01T12:25:00Z","change_id":"chg-20260301-001","actor":"ci","pipeline":"platform-and-mlops","run_id":"run-7788","result":"success"}
+{"type":"apply","ts_utc":"2026-03-01T12:35:00Z","change_id":"chg-20260301-001","actor":"ci","environment":"staging","correlation_id":"corr-77","result":"success"}
+{"type":"apply","ts_utc":"2026-03-01T13:10:00Z","change_id":"chg-20260301-001","actor":"ci","environment":"prod","correlation_id":"corr-78","result":"success"}
+{"type":"incident","ts_utc":"2026-03-02T02:05:00Z","correlation_id":"corr-78","actor":"pagerduty","summary":"Latency regression after rollout","status":"mitigated","mitigation":"Rolled back to last known good image"}
+
